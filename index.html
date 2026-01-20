@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Elizavecca Hyaluronic Acid 97% | ترطيب عميق + امتلاء للبشرة</title>
+  <meta name="description" content="سيروم Hyaluronic Acid 97% لترطيب عميق ونعومة وامتلاء للبشرة. مناسب لكل أنواع البشرة. شحن سريع داخل مصر + دفع عند الاستلام." />
+  <meta name="theme-color" content="#8F2F5F"/>
+
+  <style>
+    :root{
+      /* هدوء + وضوح أعلى */
+      --bg0:#0b0a14;
+      --bg1:#15122a;
+
+      --card:#171634;
+      --card2:#1c1a3d;
+
+      --stroke:rgba(255,255,255,.18);
+      --stroke2:rgba(255,255,255,.26);
+
+      --text:#ffffff;
+      --muted:rgba(255,255,255,.90);
+      --muted2:rgba(255,255,255,.76);
+
+      --a:#ff4fa3;
+      --b:#b85cff;
+      --c:#54f2ff;
+      --ok:#34d399;
+      --warn:#fbbf24;
+
+      --shadow: 0 14px 40px rgba(0,0,0,.46);
+      --shadow2: 0 10px 26px rgba(0,0,0,.36);
+
+      --r:20px;
+      --r2:16px;
+
+      --max: 1100px;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, "Noto Kufi Arabic", "Cairo", sans-serif;
+      background:
+        radial-gradient(900px 520px at 18% -10%, rgba(255,79,163,.14), transparent 60%),
+        radial-gradient(900px 520px at 82% 0%, rgba(184,92,255,.14), transparent 60%),
+        radial-gradient(900px 520px at 60% 110%, rgba(84,242,255,.10), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      color: var(--text);
+      line-height:1.75;
+      padding-bottom: 18px;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .wrap{ max-width:var(--max); margin:0 auto; padding:18px 14px 28px; }
+
+    /* ===== Top Notice ===== */
+    .topbar{
+      display:flex;
+      flex-direction: column;          /* ✅ دايمًا عمودي */
+      align-items: flex-start;         /* ✅ يمين/شمال حسب RTL */
+      gap: 8px;
+      padding:12px 14px;
+      border:1px solid var(--stroke);
+      border-radius: 18px;
+      background: rgba(255,255,255,.06);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow2);
+      margin: 10px 0 14px;
+    }
+    .topbar .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:7px 11px; border-radius:999px;
+      background: linear-gradient(90deg, rgba(255,79,163,.22), rgba(184,92,255,.20));
+      border: 1px solid rgba(255,255,255,.20);
+      font-weight:900;
+      letter-spacing:.2px;
+      white-space:nowrap;
+      box-shadow: 0 10px 22px rgba(0,0,0,.25);
+    }
+    .dot{
+      width:8px; height:8px; border-radius:50%;
+      background: var(--ok);
+      box-shadow: 0 0 0 6px rgba(52,211,153,.16);
+    }
+    .topbar .mini{
+      color: rgba(255,255,255,.92);
+      font-size: 14px;
+      line-height: 1.45;
+      background: rgba(0,0,0,.20);
+      border:1px solid rgba(255,255,255,.14);
+      padding: 9px 11px;
+      border-radius: 14px;
+      width: 100%;
+    }
+
+    /* ===== Hero Card ===== */
+    .hero{
+      border:1px solid var(--stroke);
+      border-radius: calc(var(--r) + 6px);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.035));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 14px;
+    }
+
+    @media(min-width: 920px){
+      .heroGrid{
+        grid-template-columns: 1.05fr .95fr; /* gallery / info */
+        gap: 18px;
+        padding: 18px;
+      }
+    }
+
+    /* ===== Gallery ===== */
+    .gallery{
+      border:1px solid var(--stroke);
+      border-radius: var(--r);
+      background: rgba(0,0,0,.22);
+      padding: 12px;
+    }
+
+    .mainImgWrap{
+      position:relative;
+      border-radius: 18px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.20);
+      background:
+        radial-gradient(1200px 600px at 30% 0%, rgba(255,79,163,.12), transparent 58%),
+        radial-gradient(1200px 600px at 70% 0%, rgba(184,92,255,.12), transparent 58%),
+        rgba(255,255,255,.05);
+    }
+
+    .mainImg{
+      width:100%;
+      height: 360px;
+      object-fit: contain;
+      display:block;
+      padding: 14px;
+      transform: translateZ(0);
+      filter: contrast(1.02) saturate(1.02);
+    }
+    @media(min-width: 920px){
+      .mainImg{ height: 430px; }
+    }
+
+    .zoomHint{
+      position:absolute;
+      left: 12px;
+      top: 12px;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.22);
+      background: rgba(0,0,0,.40);
+      color: rgba(255,255,255,.92);
+      font-size: 12px;
+      user-select:none;
+    }
+
+    /* Thumbs grid */
+    .thumbs{
+      margin-top: 12px;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media(min-width:520px){ .thumbs{ grid-template-columns: repeat(5, 1fr);} }
+
+    .thumbBtn{
+      border:1px solid rgba(255,255,255,.18);
+      border-radius: 14px;
+      padding: 6px;
+      background: rgba(255,255,255,.05);
+      cursor:pointer;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease, box-shadow .18s ease;
+      outline: none;
+    }
+    .thumbBtn:hover{
+      transform: translateY(-2px);
+      border-color: rgba(255,79,163,.55);
+      background: rgba(255,79,163,.09);
+      box-shadow: 0 10px 22px rgba(0,0,0,.25);
+    }
+    .thumbBtn[aria-selected="true"]{
+      border-color: rgba(84,242,255,.70);
+      box-shadow: 0 0 0 4px rgba(84,242,255,.14);
+      background: rgba(84,242,255,.08);
+    }
+    .thumbBtn img{
+      width:100%;
+      height: 74px;
+      object-fit: cover;
+      border-radius: 10px;
+      display:block;
+      background: rgba(0,0,0,.12);
+    }
+
+    /* ===== Info ===== */
+    .info{
+      border:1px solid var(--stroke);
+      border-radius: var(--r);
+      background: rgba(0,0,0,.22);
+      padding: 14px;
+    }
+    .kicker{
+      display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+      margin-bottom: 10px;
+    }
+    .chip{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.94);
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .chip b{ color: var(--c); }
+    .title{
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 2px 0 8px;
+      font-weight: 950;
+      letter-spacing:.2px;
+      text-shadow: 0 2px 14px rgba(0,0,0,.35);
+    }
+    @media(min-width:920px){ .title{ font-size: 28px; } }
+
+    .sub{
+      margin:0 0 12px;
+      color: var(--muted);
+      font-size: 14.6px;
+    }
+
+    .priceBox{
+      border:1px solid rgba(255,255,255,.18);
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,79,163,.14), rgba(184,92,255,.09));
+      padding: 12px;
+      box-shadow: 0 10px 26px rgba(0,0,0,.26);
+      margin: 12px 0 12px;
+    }
+    .priceRow{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap: 12px;
+      flex-wrap:wrap;
+    }
+    .priceNow{
+      font-size: 30px;
+      font-weight: 950;
+      letter-spacing:.3px;
+    }
+    .priceNow span{ font-size: 14px; font-weight: 800; color: var(--muted2); }
+    .priceWas{
+      color: rgba(255,255,255,.70);
+      font-weight: 900;
+      font-size: 14px;
+    }
+    .priceWas s{ opacity:.95; }
+    .save{
+      display:flex; gap:8px; align-items:center;
+      margin-top: 10px;
+      color: rgba(255,255,255,.92);
+      font-size: 13px;
+      font-weight: 900;
+      flex-wrap:wrap;
+    }
+    .save .pill{
+      padding:6px 10px;
+      border-radius: 999px;
+      border:1px solid rgba(255,255,255,.20);
+      background: rgba(0,0,0,.30);
+    }
+    .save .pill strong{ color: var(--warn); }
+
+    .ctaRow{
+      display:flex;
+      gap:10px;
+      margin-top: 12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      appearance:none;
+      border:none;
+      cursor:pointer;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-weight: 900;
+      letter-spacing:.2px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      transition: transform .18s ease, filter .18s ease, background .18s ease;
+      user-select:none;
+    }
+    .btn:active{ transform: translateY(1px) scale(.99); }
+    .btnPrimary{
+      flex: 1 1 240px;
+      color:#0b0a10;
+      background: linear-gradient(90deg, var(--a), var(--b), var(--c));
+      box-shadow: 0 16px 36px rgba(255,79,163,.22);
+    }
+    .btn:hover{ filter: brightness(1.08); transform: translateY(-1px); }
+
+    .bullets{
+      margin-top: 12px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media(min-width:520px){ .bullets{ grid-template-columns: 1fr 1fr; } }
+    .b{
+      border:1px solid rgba(255,255,255,.16);
+      border-radius: 16px;
+      padding: 10px 12px;
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.90);
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .b strong{ color: var(--ok); }
+
+    /* ===== Sections ===== */
+    .section{
+      margin-top: 14px;
+      border:1px solid var(--stroke);
+      border-radius: var(--r);
+      background: rgba(255,255,255,.04);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .sectionHead{
+  padding: 14px 14px 10px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+
+  background:
+    radial-gradient(700px 180px at 20% 0%, rgba(255,79,163,.10), transparent 60%),
+    radial-gradient(700px 180px at 80% 0%, rgba(84,242,255,.08), transparent 60%),
+    linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.15));
+}
+
+    .sectionHead h2{
+      margin:0;
+      font-size: 16.5px;
+      letter-spacing:.2px;
+      font-weight: 950;
+      text-shadow: 0 2px 12px rgba(0,0,0,.25);
+    }
+    .sectionBody{ padding: 14px; color: rgba(255,255,255,.92); }
+
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media(min-width:920px){ .grid2{ grid-template-columns: 1fr 1fr; } }
+
+    .card{
+      border:1px solid rgba(255,255,255,.16);
+      border-radius: 16px;
+      padding: 12px;
+      background: rgba(0,0,0,.22);
+    }
+    .card h3{
+      margin:0 0 6px;
+      font-size: 14.5px;
+      font-weight: 950;
+      color: rgba(255,255,255,.96);
+    }
+    .card p{ margin:0; color: rgba(255,255,255,.88); font-size: 13.6px; }
+
+    .steps{
+      margin:0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap: 10px;
+    }
+    .step{
+      border:1px solid rgba(255,255,255,.16);
+      border-radius: 16px;
+      padding: 12px;
+      background: rgba(0,0,0,.22);
+      color: rgba(255,255,255,.90);
+      font-weight: 700;
+    }
+    .step .num{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:28px; height:28px;
+      border-radius: 10px;
+      background: rgba(255,79,163,.16);
+      border:1px solid rgba(255,79,163,.42);
+      font-weight: 950;
+      margin-left: 8px;
+      color: rgba(255,255,255,.95);
+    }
+
+    /* ===== Reviews ===== */
+    .reviewsTop{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .stars{
+      display:flex; gap:3px; align-items:center;
+      color: #ffd166;
+      font-size: 14px;
+      letter-spacing: .4px;
+      text-shadow: 0 2px 10px rgba(0,0,0,.25);
+    }
+    .rating{
+      color: rgba(255,255,255,.92);
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .reviewsGrid{
+      margin-top: 12px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media(min-width:720px){ .reviewsGrid{ grid-template-columns: 1fr 1fr; } }
+
+    .rev{
+      border:1px solid rgba(255,255,255,.16);
+      border-radius: 16px;
+      padding: 12px;
+      background: rgba(0,0,0,.22);
+    }
+    .revHead{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      margin-bottom: 8px;
+    }
+    .who{
+      font-weight: 950;
+      font-size: 13.5px;
+      color: rgba(255,255,255,.96);
+    }
+    .where{
+      color: rgba(255,255,255,.78);
+      font-weight: 800;
+      font-size: 12.5px;
+    }
+    .rev p{
+      margin:0;
+      color: rgba(255,255,255,.90);
+      font-size: 13.6px;
+    }
+
+    /* ===== FAQ accordion ===== */
+    .faq{
+      display:grid;
+      gap: 10px;
+    }
+    details{
+      border:1px solid rgba(255,255,255,.16);
+      border-radius: 16px;
+      background: rgba(0,0,0,.22);
+      overflow:hidden;
+    }
+    summary{
+      cursor:pointer;
+      padding: 12px 12px;
+      font-weight: 950;
+      list-style:none;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 10px;
+      color: rgba(255,255,255,.96);
+    }
+    summary::-webkit-details-marker{ display:none; }
+    .chev{
+      width:26px; height:26px;
+      border-radius: 10px;
+      border:1px solid rgba(255,255,255,.20);
+      display:inline-flex; align-items:center; justify-content:center;
+      background: rgba(255,255,255,.06);
+      transition: transform .18s ease;
+      flex:0 0 auto;
+    }
+    details[open] .chev{ transform: rotate(180deg); }
+    .faqAns{
+      padding: 0 12px 12px;
+      color: rgba(255,255,255,.88);
+      font-size: 13.6px;
+    }
+
+    /* ===== Lightbox ===== */
+    .lb{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.74);
+      backdrop-filter: blur(6px);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index: 1000;
+      padding: 18px;
+    }
+    .lb.open{ display:flex; }
+    .lbBox{
+      max-width: 980px;
+      width: min(980px, 100%);
+      border-radius: 22px;
+      border:1px solid rgba(255,255,255,.20);
+      background: rgba(15,13,25,.78);
+      box-shadow: 0 26px 80px rgba(0,0,0,.72);
+      overflow:hidden;
+    }
+    .lbTop{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(255,255,255,.14);
+    }
+    .lbTop b{ font-size: 13px; color: rgba(255,255,255,.92); }
+    .lbClose{
+      border:1px solid rgba(255,255,255,.22);
+      background: rgba(255,255,255,.08);
+      color: rgba(255,255,255,.95);
+      border-radius: 12px;
+      padding: 8px 10px;
+      cursor:pointer;
+      font-weight: 950;
+    }
+    .lbImg{
+      width: 100%;
+      height: min(78vh, 720px);
+      object-fit: contain;
+      display:block;
+      padding: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <div class="topbar" aria-label="شريط معلومات">
+      <div class="badge"><span class="dot"></span> أصلي 100% • شحن سريع داخل مصر</div>
+      <div class="mini">ترطيب وامتلاء للبشرة بتركيز Hyaluronic Acid 97% ✨</div>
+    </div>
+
+    <section class="hero" aria-label="واجهة المنتج">
+      <div class="heroGrid">
+
+        <!-- ====== GALLERY ====== -->
+        <div class="gallery">
+          <div class="mainImgWrap" role="button" tabindex="0" id="mainZoom" aria-label="تكبير الصورة">
+            <div class="zoomHint">🔎 اضغط لتكبير</div>
+            <img id="mainImg" class="mainImg"
+                 src="https://i.postimg.cc/zG88PB6s/0000130.webp"
+                 alt="Elizavecca Hyaluronic Acid 97% - صورة المنتج الأساسية" />
+          </div>
+
+          <div class="thumbs" aria-label="صور المنتج - جريد">
+            <button class="thumbBtn" type="button" aria-selected="true"
+                    data-img="https://i.postimg.cc/zG88PB6s/0000130.webp"
+                    aria-label="صورة 1">
+              <img src="https://i.postimg.cc/zG88PB6s/0000130.webp" alt="صورة 1" />
+            </button>
+
+            <button class="thumbBtn" type="button" aria-selected="false"
+                    data-img="https://i.postimg.cc/DwnnYZHM/1006314_2_scaled_454x454.webp"
+                    aria-label="صورة 2">
+              <img src="https://i.postimg.cc/DwnnYZHM/1006314_2_scaled_454x454.webp" alt="صورة 2" />
+            </button>
+
+            <button class="thumbBtn" type="button" aria-selected="false"
+                    data-img="https://i.postimg.cc/vZbbSBkj/1006314_4_scaled_454x454.webp"
+                    aria-label="صورة 3">
+              <img src="https://i.postimg.cc/vZbbSBkj/1006314_4_scaled_454x454.webp" alt="صورة 3" />
+            </button>
+
+            <button class="thumbBtn" type="button" aria-selected="false"
+                    data-img="https://i.postimg.cc/fRCD4sQB/elizavecca_witch_piggy_hell_pore_control_hyaluronic_acid_97_50ml_4ybr_01720949540.webp"
+                    aria-label="صورة 4">
+              <img src="https://i.postimg.cc/fRCD4sQB/elizavecca_witch_piggy_hell_pore_control_hyaluronic_acid_97_50ml_4ybr_01720949540.webp" alt="صورة 4" />
+            </button>
+
+            <button class="thumbBtn" type="button" aria-selected="false"
+                    data-img="https://i.postimg.cc/RZ44bF2r/products_1628066970_3849.jpg"
+                    aria-label="صورة 5">
+              <img src="https://i.postimg.cc/RZ44bF2r/products_1628066970_3849.jpg" alt="صورة 5" />
+            </button>
+          </div>
+        </div>
+
+        <!-- ====== INFO ====== -->
+        <aside class="info" aria-label="معلومات المنتج">
+          <div class="kicker">
+            <span class="chip">💧 <b>97%</b> Hyaluronic</span>
+            <span class="chip">✨ ترطيب + امتلاء</span>
+            <span class="chip">🧴 50ml</span>
+            <span class="chip">⭐ 4.8/5 (23)</span>
+          </div>
+
+          <h1 class="title">Elizavecca Hyaluronic Acid 97%<br/>ترطيب عميق + نضارة فورية</h1>
+          <p class="sub">
+            لو بشرتك بتشد/بتتقشر/بتحسّيها عطشانة… السيروم ده معمول عشان يديك ترطيب قوي ويقلّل مظهر الجفاف والخطوط الرفيعة ويخلي البشرة
+            <b>ممتلئة وناعمة</b> من أول أسبوع.
+          </p>
+
+          <div class="priceBox" aria-label="السعر والخصم">
+            <div class="priceRow">
+              <div class="priceNow">749 <span>جنيه</span></div>
+              <div class="priceWas">قبل الخصم: <s>900 جنيه</s></div>
+            </div>
+            <div class="save">
+              <span class="pill">خصم: <strong>17%</strong></span>
+              <span class="pill">وفّرت: <strong>151</strong> جنيه</span>
+              <span class="pill">لفترة محدودة 🔥</span>
+            </div>
+
+            <div class="ctaRow">
+              <a class="btn btnPrimary" href="#reviews">شوفي تقييمات العملاء ⭐</a>
+            </div>
+          </div>
+
+          <div class="bullets" aria-label="نقاط سريعة">
+            <div class="b">✅ مناسب لكل أنواع البشرة (خصوصًا الجافة والمختلطة)</div>
+            <div class="b">✅ يدي <strong>Glow</strong> ويظبط ملمس البشرة</div>
+            <div class="b">✅ ينفع قبل المكياج عشان يمنع الكلكعة</div>
+            <div class="b">✅ امتصاص سريع بدون إحساس دهني</div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ====== DESCRIPTION ====== -->
+    <section class="section" aria-label="وصف المنتج">
+      <div class="sectionHead"><h2>وصف المنتج</h2></div>
+      <div class="sectionBody">
+        <div class="grid2">
+          <div class="card">
+            <h3>بيعمل إيه بالظبط؟</h3>
+            <p>
+              سيروم بتركيز عالي من <b>Hyaluronic Acid</b> يساعد على جذب وحبس الترطيب داخل الجلد، وده بيظهر على البشرة في صورة
+              <b>نعومة + امتلاء + نضارة</b> وتقليل إحساس الشد والجفاف.
+            </p>
+          </div>
+          <div class="card">
+            <h3>هيناسب مين؟</h3>
+            <p>
+              مناسب للجافة والمختلطة والدهنية كمان، خصوصًا لو عندك جفاف بسبب التكييف/الشمس/غسول قوي أو بتستخدمي مقشرات.
+              وكمان ممتاز قبل المكياج كـ “Base” لترطيب متوازن.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== HOW TO USE ====== -->
+    <section class="section" aria-label="طريقة الاستخدام" id="how">
+      <div class="sectionHead"><h2>طريقة الاستخدام</h2></div>
+      <div class="sectionBody">
+        <ul class="steps">
+          <li class="step"><span class="num">1</span> على بشرة <b>نظيفة</b> (بعد الغسول/التونر لو بتستخدميه).</li>
+          <li class="step"><span class="num">2</span> حطي 2–3 نقط، ووزّعي بلطف على الوجه والرقبة.</li>
+          <li class="step"><span class="num">3</span> استني 30–60 ثانية لحد ما يمتص.</li>
+          <li class="step"><span class="num">4</span> اقفلي الترطيب بكريم مرطب مناسب (مهم جدًا).</li>
+          <li class="step"><span class="num">5</span> الصبح لازم <b>واقي شمس</b> لو هتخرجي.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====== TIPS ====== -->
+    <section class="section" aria-label="نصائح مهمة للاستخدام">
+      <div class="sectionHead"><h2>نصائح مهمة (عشان تضمني أفضل نتيجة)</h2></div>
+      <div class="sectionBody">
+        <div class="grid2">
+          <div class="card">
+            <h3>السر في الهاليورونيك</h3>
+            <p>حطيه على بشرة “شبه مبلولة” (مش ناشفة جدًا) — ده بيزود الترطيب ويقلل أي إحساس شد.</p>
+          </div>
+          <div class="card">
+            <h3>ما تسيبيهوش لوحده</h3>
+            <p>لازم مرطب بعده، لأن الهاليورونيك “يسحب” رطوبة… وبدون مرطب ممكن تحسي بجفاف.</p>
+          </div>
+          <div class="card">
+            <h3>للبشرة الدهنية</h3>
+            <p>استخدمي طبقة خفيفة + مرطب جل خفيف. هيقلل لمعان “الجفاف” اللي بيبان كدهون.</p>
+          </div>
+          <div class="card">
+            <h3>متى تظهر النتيجة؟</h3>
+            <p>نضارة ونعومة غالبًا من أول أيام… والامتلاء وتحسن الملمس خلال 1–2 أسبوع مع الاستمرار.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== REVIEWS ====== -->
+    <section class="section" aria-label="تقييمات العملاء" id="reviews">
+      <div class="sectionHead">
+        <div class="reviewsTop">
+          <h2>تقييمات العملاء (23 تقييم)</h2>
+          <div>
+            <div class="stars" aria-label="تقييم 4.8 من 5">★★★★★</div>
+            <div class="rating">4.8/5 • ناس كتير رجعت تشتريه تاني ✅</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sectionBody">
+        <div class="reviewsGrid">
+
+          <div class="rev"><div class="revHead"><div><div class="who">نهى</div><div class="where">الزمالك – القاهرة</div></div><div class="stars">★★★★★</div></div><p>الترطيب فرق معايا من أول أسبوع… وبشرتي بقت أنعم ومفيش شد بعد الغسول.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">مريم</div><div class="where">المعادي – القاهرة</div></div><div class="stars">★★★★★</div></div><p>بيدي جلو حلو وملمس البشرة اتغير… خصوصًا حوالين الأنف.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">سارة</div><div class="where">التجمع الخامس – القاهرة الجديدة</div></div><div class="stars">★★★★★</div></div><p>خفييف وبيمتص بسرعة… والمكياج بقى ثابت أكتر.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">دينا</div><div class="where">الشيخ زايد – الجيزة</div></div><div class="stars">★★★★☆</div></div><p>ممتاز… بس لازم مرطب بعده. مع المرطب النتيجة تحفة.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">هبة</div><div class="where">مصر الجديدة – القاهرة</div></div><div class="stars">★★★★★</div></div><p>كان عندي شد بسبب التكييف… دلوقتي اتحسن جدًا.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">رانيا</div><div class="where">سموحة – الإسكندرية</div></div><div class="stars">★★★★★</div></div><p>ترطيب عميق ويدي امتلاء… بشرتي الجافة حبته جدًا.</p></div>
+
+          <div class="rev"><div class="revHead"><div><div class="who">سلمى</div><div class="where">الدقي – الجيزة</div></div><div class="stars">★★★★★</div></div><p>نعومة من أول كام يوم… ووشي مبقاش يلمع من الجفاف.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">ياسمين</div><div class="where">المهندسين – الجيزة</div></div><div class="stars">★★★★★</div></div><p>بيشرب بسرعة ومش بيسيب طبقة مزعجة… ممتاز تحت الكريم.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">آية</div><div class="where">مدينة نصر – القاهرة</div></div><div class="stars">★★★★☆</div></div><p>حلو قوي… بس أنا بحطه على بشرة رطبة شوية وفرق أكتر.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">منة</div><div class="where">شيراتون – القاهرة</div></div><div class="stars">★★★★★</div></div><p>البشرة بقت شكلها “ممتلئ” ومش متعبة… خصوصًا الصبح.</p></div>
+
+          <div class="rev"><div class="revHead"><div><div class="who">بسنت</div><div class="where">الرحاب – القاهرة الجديدة</div></div><div class="stars">★★★★★</div></div><p>كان عندي تقشير… معاه ومع مرطب خفيف الموضوع اتحل.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">فرح</div><div class="where">مدينتي – القاهرة الجديدة</div></div><div class="stars">★★★★★</div></div><p>حسيته بيرطّب من غير ما يزود دهون… ممتاز للمختلطة.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">نادين</div><div class="where">كورنيش المعادي – القاهرة</div></div><div class="stars">★★★★★</div></div><p>مناسب جدًا قبل المكياج… الفاونديشن مبقاش يكتّل.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">شيماء</div><div class="where">أكتوبر – الجيزة</div></div><div class="stars">★★★★☆</div></div><p>ترطيب جميل… وريحته خفيفة، المهم ما تنسيش المرطب بعده.</p></div>
+
+          <div class="rev"><div class="revHead"><div><div class="who">هند</div><div class="where">جاردن سيتي – القاهرة</div></div><div class="stars">★★★★★</div></div><p>فرق في ملمس البشرة… وبقت أنعم ومشدودة بشكل لطيف.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">نور</div><div class="where">المنيل – القاهرة</div></div><div class="stars">★★★★★</div></div><p>بيطري الجفاف بسرعة… وبستخدمه صباح ومساء.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">سُهى</div><div class="where">هليوبوليس – القاهرة</div></div><div class="stars">★★★★★</div></div><p>ممتاز للبشرة الحساسة عندي… مفيش تهيّج والحمد لله.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">مها</div><div class="where">رشدي – الإسكندرية</div></div><div class="stars">★★★★★</div></div><p>ترطيب قوي… ووشي بقى منور أكتر مع الاستمرار.</p></div>
+
+          <div class="rev"><div class="revHead"><div><div class="who">روان</div><div class="where">كفر عبده – الإسكندرية</div></div><div class="stars">★★★★★</div></div><p>خفيف ومش دهني… أفضل سيروم ترطيب جربته لحد دلوقتي.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">ليلى</div><div class="where">سان ستيفانو – الإسكندرية</div></div><div class="stars">★★★★★</div></div><p>بيقلل إحساس الشد جدًا… وبشرتي بقت مرنة وناعمة.</p></div>
+          <div class="rev"><div class="revHead"><div><div class="who">جُمانة</div><div class="where">جليم – الإسكندرية</div></div><div class="stars">★★★★☆</div></div><p>نتيجته قوية… أنا بس بستخدم كمية قليلة عشان ما أحسش بلزوجة.</p></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== WHY US ====== -->
+    <section class="section" aria-label="ليه تشتري من متجرنا">
+      <div class="sectionHead"><h2>ليه تشتري من متجرنا؟</h2></div>
+      <div class="sectionBody">
+        <div class="grid2">
+          <div class="card">
+            <h3>✅ ضمان الأصلي</h3>
+            <p>منتج أصلي 100% — بنهتم بالمصدر والتخزين عشان توصلك الجودة زي ما هي.</p>
+          </div>
+          <div class="card">
+            <h3>🚚 شحن سريع + تغليف محترم</h3>
+            <p>توصيل سريع داخل مصر وتغليف آمن عشان المنتج يوصل سليم.</p>
+          </div>
+          <div class="card">
+            <h3>💬 دعم سريع</h3>
+            <p>لو محتاجة ترشيح روتين أو طريقة استخدام… بنساعدك تختاري الأنسب لبشرتك.</p>
+          </div>
+          <div class="card">
+            <h3>💳 دفع عند الاستلام</h3>
+            <p>اطمني… تقدري تدفعي عند الاستلام (حسب سياسة الشحن المتاحة عندك).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FAQ ====== -->
+    <section class="section" aria-label="أسئلة شائعة">
+      <div class="sectionHead"><h2>أسئلة شائعة</h2></div>
+      <div class="sectionBody">
+        <div class="faq">
+          <details>
+            <summary>هل ينفع للبشرة الدهنية؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">أيوه ينفع جدًا، بس استخدمي كمية قليلة واتبعيه بمرطب جل خفيف لو بشرتك بتلمع.</div>
+          </details>
+
+          <details>
+            <summary>أستخدمه قد إيه في اليوم؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">مرتين يوميًا (صباحًا ومساءً) لو بشرتك محتاجة ترطيب قوي، أو مرة واحدة لو روتينك بسيط.</div>
+          </details>
+
+          <details>
+            <summary>ينفع تحت المكياج؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">ممتاز تحت المكياج—بيقلل جفاف وتكتل الفاونديشن، بس استني دقيقة قبل ما تحطي الكريم/المكياج.</div>
+          </details>
+
+          <details>
+            <summary>لازم مرطب بعده؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">نعم مهم جدًا—الهاليورونيك بيشتغل أحسن لما “تقفليه” بمرطب عشان يحبس الترطيب.</div>
+          </details>
+
+          <details>
+            <summary>متى تظهر النتيجة؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">النعومة والنضارة غالبًا من أول أسبوع… وتحسن الملمس والامتلاء خلال 1–2 أسبوع مع الاستمرار.</div>
+          </details>
+
+          <details>
+            <summary>هل يناسب البشرة الحساسة؟ <span class="chev">⌄</span></summary>
+            <div class="faqAns">غالبًا مناسب، لكن لو بشرتك حساسة جدًا اعملي اختبار بسيط على جزء صغير 24 ساعة قبل الاستخدام المنتظم.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lb" aria-hidden="true">
+    <div class="lbBox" role="dialog" aria-label="عرض الصورة بحجم كبير">
+      <div class="lbTop">
+        <b>عرض الصورة</b>
+        <button class="lbClose" type="button" id="lbClose">إغلاق ✕</button>
+      </div>
+      <img id="lbImg" class="lbImg" src="" alt="صورة مكبرة للمنتج" />
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const mainImg = document.getElementById('mainImg');
+      const thumbs  = Array.from(document.querySelectorAll('.thumbBtn'));
+      const mainZoom = document.getElementById('mainZoom');
+
+      function setMain(src){
+        mainImg.src = src;
+        thumbs.forEach(b => b.setAttribute('aria-selected', (b.dataset.img === src) ? 'true' : 'false'));
+      }
+
+      thumbs.forEach(btn => {
+        btn.addEventListener('click', () => setMain(btn.dataset.img));
+      });
+
+      // Lightbox
+      const lb = document.getElementById('lb');
+      const lbImg = document.getElementById('lbImg');
+      const lbClose = document.getElementById('lbClose');
+
+      function openLb(){
+        lbImg.src = mainImg.src;
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden','false');
+      }
+      function closeLb(){
+        lb.classList.remove('open');
+        lb.setAttribute('aria-hidden','true');
+      }
+
+      mainZoom.addEventListener('click', openLb);
+      mainZoom.addEventListener('keydown', (e)=>{ if(e.key === 'Enter' || e.key === ' ') openLb(); });
+
+      lbClose.addEventListener('click', closeLb);
+      lb.addEventListener('click', (e)=>{ if(e.target === lb) closeLb(); });
+      document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeLb(); });
+    })();
+  </script>
+</body>
+</html>
